@@ -9,6 +9,7 @@ import { AuthService } from './auth.service';
   imports: [FormsModule],
   templateUrl: './auth.component.html',
   styleUrl: './auth.component.css',
+  
 })
 export class AuthComponent {
   email = signal('');

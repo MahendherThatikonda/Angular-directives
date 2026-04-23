@@ -9,5 +9,7 @@
     <p>Only Admins Should see this</p>
   } -->
 
-  <p *ngIf="isAdmin()"> Only admins should see this!</p>
+  <p *appAuth="'admin'" class="protected-content admin"> Only admins should see this!</p>
+  <p *appAuth="'user'" class="protected-content unauthenticated">Regular Users should see this!</p>
+    <p *appAuth="'user'" class="protected-content authenticated">Guest Users should see this!</p>
 </main>
